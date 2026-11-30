@@ -86,4 +86,19 @@
          <ClustersInfo Id="1" NumCores="4" Type="big" />
 
     </Config3>
+
+    <Config4>
+
+         <TargetInfo
+             Target="msm8917"
+             NumClusters="1"
+             TotalNumCores="4"
+             SocIds="303,307,308,309,320"
+             SynCore="1"
+             MinCoreOnline="1"
+             GovInstanceType="1" />
+
+         <ClustersInfo Id="0" NumCores="4" Type="big" />
+
+    </Config4>
 </TargetConfig>

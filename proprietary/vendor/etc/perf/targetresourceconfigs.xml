@@ -74,5 +74,21 @@ as anyway perflock calls of these resources would fail. -->
 
         <Config MajorValue="0xD" MinorValue="0x0" Supported="no" /> <!--  l3_min_freq -->
 
+        <!-- msm8917 (TB-X304), from the msm8937-family LA.UM perf configs -->
+        <Config MajorValue="0x1" MinorValue="0x1" Target="msm8917" Node="/sys/module/lpm_levels/perf/perf-l2-pc/idle_enabled" />
+        <Config MajorValue="0x5" MinorValue="0x0" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/above_hispeed_delay" />
+        <Config MajorValue="0x5" MinorValue="0x1" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/boost" />
+        <Config MajorValue="0x5" MinorValue="0x3" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/boostpulse_duration" />
+        <Config MajorValue="0x5" MinorValue="0x4" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/go_hispeed_load" />
+        <Config MajorValue="0x5" MinorValue="0x5" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/hispeed_freq" />
+        <Config MajorValue="0x5" MinorValue="0x6" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/io_is_busy" />
+        <Config MajorValue="0x5" MinorValue="0x7" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/min_sample_time" />
+        <Config MajorValue="0x5" MinorValue="0x8" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/target_loads" />
+        <Config MajorValue="0x5" MinorValue="0x9" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/timer_rate" />
+        <Config MajorValue="0x5" MinorValue="0xA" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/timer_slack" />
+        <Config MajorValue="0x5" MinorValue="0xB" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/max_freq_hysteresis" />
+        <Config MajorValue="0x5" MinorValue="0xC" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/use_sched_load" />
+        <Config MajorValue="0x5" MinorValue="0xD" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/use_migration_notif" />
+        <Config MajorValue="0x5" MinorValue="0xE" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/ignore_hispeed_on_notif " />
     </PerfResources>
 </ResourceConfigs>
