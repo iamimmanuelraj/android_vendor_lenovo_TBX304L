@@ -185,7 +185,7 @@ android_app_import {
 	name: "DaxUI",
 	owner: "lenovo",
 	apk: "proprietary/vendor/app/DaxUI/DaxUI.apk",
-	presigned: true,
+	default_dev_cert: true,
 	dex_preopt: {
 		enabled: false,
 	},
