@@ -181,3 +181,13 @@ dex_import {
 	jars: ["proprietary/system/framework/WfdCommon.jar"],
 }
 
+android_app_import {
+	name: "DaxUI",
+	owner: "lenovo",
+	apk: "proprietary/vendor/app/DaxUI/DaxUI.apk",
+	presigned: true,
+	dex_preopt: {
+		enabled: false,
+	},
+	soc_specific: true,
+}
