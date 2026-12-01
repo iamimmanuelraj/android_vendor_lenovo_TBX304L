@@ -695,12 +695,14 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/libdlbdapstorage.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdlbdapstorage.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/libdlbdsservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdlbdsservice.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/libdlbmemoryservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdlbmemoryservice.so \
+    vendor/lenovo/TBX304L/proprietary/vendor/lib/libstagefright_foundation-v27.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_foundation-v27.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/soundfx/libswdap.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libswdap.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/vendor.dolby.hardware.dms@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.dolby.hardware.dms@1.0-impl.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib/vendor.dolby.hardware.dms@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.dolby.hardware.dms@1.0.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/libdlbdapstorage.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbdapstorage.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/libdlbdsservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbdsservice.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/libdlbmemoryservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbmemoryservice.so \
+    vendor/lenovo/TBX304L/proprietary/vendor/lib64/libstagefright_foundation-v27.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation-v27.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/soundfx/libswdap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswdap.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/vendor.dolby.hardware.dms@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@1.0-impl.so \
     vendor/lenovo/TBX304L/proprietary/vendor/lib64/vendor.dolby.hardware.dms@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@1.0.so
