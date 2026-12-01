@@ -716,7 +716,6 @@ PRODUCT_PACKAGES += \
     libsdm-disp-vndapis \
     QtiTelephonyService \
     datastatusnotification \
-    uceShimService \
     ims \
     qcrilmsgtunnel \
     WfdService \
