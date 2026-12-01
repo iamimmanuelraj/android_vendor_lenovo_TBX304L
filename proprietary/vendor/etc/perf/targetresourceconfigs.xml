@@ -74,7 +74,7 @@ as anyway perflock calls of these resources would fail. -->
 
         <Config MajorValue="0xD" MinorValue="0x0" Supported="no" /> <!--  l3_min_freq -->
 
-        <!-- msm8917 (TB-X304), from the msm8937-family LA.UM perf configs -->
+        <!-- msm8917 (TB-X304L), from the msm8937-family LA.UM perf configs -->
         <Config MajorValue="0x1" MinorValue="0x1" Target="msm8917" Node="/sys/module/lpm_levels/perf/perf-l2-pc/idle_enabled" />
         <Config MajorValue="0x5" MinorValue="0x0" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/above_hispeed_delay" />
         <Config MajorValue="0x5" MinorValue="0x1" Target="msm8917" Node="/sys/devices/system/cpu/cpufreq/interactive/boost" />
